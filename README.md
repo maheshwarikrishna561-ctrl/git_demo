@@ -1,4 +1,4 @@
 # git_demo
 This is my first project
-Demo
+demo
 Author - Krishna Maheshwari
